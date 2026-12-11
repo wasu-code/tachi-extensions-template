@@ -1,24 +1,18 @@
 [
   {
-    "name": "Dummy Factory",
-    "pkg": "org.example.extension.all.dummyfactory",
-    "apk": "extension-all.dummyfactory-v1.6.1.apk",
+    "name": "Test Factory",
+    "pkg": "org.example.extension.all.testfactory",
+    "apk": "extension-all.testfactory-v1.6.1.apk",
     "lang": "all",
     "code": 1,
     "version": "1.6.1",
     "nsfw": 0,
     "sources": [
       {
-        "id": 6475585784466586878,
-        "name": "Dummy Factory",
+        "id": 4729257528383763255,
+        "name": "Test Examples",
         "lang": "en",
-        "baseUrl": "https://example.org"
-      },
-      {
-        "id": 126478334848992847,
-        "name": "Dummy Factory",
-        "lang": "fr",
-        "baseUrl": "https://example.org/fr"
+        "baseUrl": ""
       }
     ]
   },
